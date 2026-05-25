@@ -1,0 +1,17 @@
+# Secrets — never commit
+blinds/secrets.h
+*.secrets.h
+
+# Arduino / PlatformIO build artifacts
+build/
+.pio/
+.pioenvs/
+.piolibdeps/
+*.elf
+*.hex
+*.bin
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
